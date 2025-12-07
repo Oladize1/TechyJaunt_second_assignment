@@ -22,7 +22,7 @@ Even though it is a small project, I tried to organize it in a clean and underst
 ## Folder Structure
 I used the MVC pattern where i separate the model, controller, routes and the config functionalities in diffferent folder
 
-### Why I arranged it this way (beginner explanation)
+### Why I arranged it this way
 - The `models` folder stores my Mongoose schema.
 - The `controllers` folder contains the logic for each API route.
 - The `routes` folder stores the different endpoints.
