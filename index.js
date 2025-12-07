@@ -13,7 +13,7 @@ const app = express()
 app.use(express.json())
 app.use(morgan('dev'))
 
-app.use('/task', taskRouter)
+app.use('api/task', taskRouter)
 
 app.get('/test', (req, res) => {
     res.send('testing endpoints')

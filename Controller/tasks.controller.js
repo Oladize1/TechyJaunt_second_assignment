@@ -9,6 +9,22 @@ export const getAllTasks = async (req, res) => {
         return res.status(500).json('Internal Server Error')
     }
 }
+
+export const getSingleTask = async (req, res) => {
+    try {
+        const {id} = req.params
+        const task = await Task.findById(id)
+        if (!task) {
+            return res.status(400).json('Task not found')
+        }
+        return res.status(200).json(task)
+
+    } catch (error) {
+       console.log(error)
+       return res.status(500).json('Internal Server Error')
+    }
+} 
+
 export const createTask = async (req, res) => {
     try {
         const {task, completed} = req.body
